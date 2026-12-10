@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naturepedia | Nature Knowledge Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+
+    <input type="text" id="searchInput"
+    placeholder="Search Here...">
+
+    <div class="top-links">
+        <span>Explore Nature Knowledge</span>
+        <span>🌐 English</span>
+        <span>♿ Accessibility</span>
+    </div>
+
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        <div class="logo-icon">🌿</div>
+
+        <div class="logo-name">
+            <span>Nature</span>
+            <h2>pedia</h2>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#fruits">Fruits</a>
+        <a href="#vegetables">Vegetables</a>
+        <a href="#flowers">Flowers</a>
+        <a href="#plants">Plants</a>
+        <a href="#about">About</a>
+    </nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            🌱 WELCOME TO THE WORLD OF NATURE
+        </span>
+
+        <h1>
+            Discover The<br>
+            Wonderful World<br>
+            Of <span>Nature.</span>
+        </h1>
+
+        <p>
+            Explore thousands of fruits, vegetables,
+            flowers and plants. Discover their scientific
+            names, origins, nutritional values and
+            fascinating facts.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#explore" class="primary-btn">
+                Explore Nature →
+            </a>
+
+            <a href="#about" class="secondary-btn">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="floating-card card-one">
+        <span>🍎</span>
+        <div>
+            <h4>Fruit World</h4>
+            <p>Explore fruit varieties</p>
+        </div>
+    </div>
+
+    <div class="floating-card card-two">
+        <span>🌺</span>
+        <div>
+            <h4>Flower World</h4>
+            <p>Discover beautiful flowers</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- EXPLORE SECTION -->
+
+<section class="categories" id="explore">
+
+    <div class="section-heading">
+        <span>EXPLORE THE WORLD</span>
+
+        <h2>Discover Nature's Treasures</h2>
+
+        <p>
+            Learn about the amazing diversity
+            of the natural world.
+        </p>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#fruits" class="category-card">
+
+            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=600">
+
+            <h3>🍎 Fruits</h3>
+
+            <p>Discover fruit varieties, origins and nutritional benefits.</p>
+
+        </a>
+
+        <a href="#vegetables" class="category-card">
+
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600">
+
+            <h3>🥦 Vegetables</h3>
+
+            <p>Explore vegetable varieties and cultivation methods.</p>
+
+        </a>
+
+        <a href="#flowers" class="category-card">
+
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600">
+
+            <h3>🌺 Flowers</h3>
+
+            <p>Discover flower species, colours and scientific names.</p>
+
+        </a>
+
+        <a href="#plants" class="category-card">
+
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600">
+
+            <h3>🌳 Trees & Plants</h3>
+
+            <p>Learn about trees, herbs and medicinal plants.</p>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FRUITS -->
+
+<section class="information-section" id="fruits">
+
+    <div class="section-heading">
+        <span>FRUIT ENCYCLOPEDIA</span>
+        <h2>Explore The World Of Fruits 🍎</h2>
+        <p>Discover fruits from around the world.</p>
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=500">
+            <h3>Apple</h3>
+            <p>Scientific Name: Malus domestica</p>
+            <p>Contains dietary fibre and vitamin C.</p>
+        </div>
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=500">
+            <h3>Mango</h3>
+            <p>Scientific Name: Mangifera indica</p>
+            <p>A tropical fruit containing vitamins A and C.</p>
+        </div>
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500">
+            <h3>Banana</h3>
+            <p>Scientific Name: Musa spp.</p>
+            <p>A popular tropical fruit containing potassium.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VEGETABLES -->
+
+<section class="information-section light" id="vegetables">
+
+    <div class="section-heading">
+        <span>VEGETABLE ENCYCLOPEDIA</span>
+        <h2>Explore The World Of Vegetables 🥦</h2>
+        <p>Learn about different vegetable varieties.</p>
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=500">
+            <h3>Carrot</h3>
+            <p>Scientific Name: Daucus carota</p>
+            <p>Contains beta-carotene and dietary fibre.</p>
+        </div>
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=500">
+            <h3>Broccoli</h3>
+            <p>Scientific Name: Brassica oleracea</p>
+            <p>Contains vitamins C and K.</p>
+        </div>
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500">
+            <h3>Tomato</h3>
+            <p>Scientific Name: Solanum lycopersicum</p>
+            <p>Contains vitamin C and lycopene.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FLOWERS -->
+
+<section class="information-section" id="flowers">
+
+    <div class="section-heading">
+        <span>FLOWER ENCYCLOPEDIA</span>
+        <h2>Explore The World Of Flowers 🌺</h2>
+        <p>Discover beautiful flowers and their characteristics.</p>
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500">
+            <h3>Rose</h3>
+            <p>Scientific Name: Rosa spp.</p>
+            <p>Famous for its fragrance and beautiful petals.</p>
+        </div>
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500">
+            <h3>Sunflower</h3>
+            <p>Scientific Name: Helianthus annuus</p>
+            <p>A flowering plant known for its large flower heads.</p>
+        </div>
+
+        <div class="info-card">
+            <img src="https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=500">
+            <h3>Lotus</h3>
+            <p>Scientific Name: Nelumbo nucifera</p>
+            <p>An aquatic flowering plant.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PLANTS -->
+
+<section class="knowledge-section" id="plants">
+
+    <div class="section-heading">
+        <span>BOTANICAL KNOWLEDGE</span>
+        <h2>Learn More About Nature</h2>
+    </div>
+
+    <div class="knowledge-grid">
+
+        <div class="knowledge-box">
+            <h1>🔬</h1>
+            <h3>Scientific Information</h3>
+            <p>Learn scientific names, classifications and plant species.</p>
+        </div>
+
+        <div class="knowledge-box">
+            <h1>🍃</h1>
+            <h3>Nutrition & Benefits</h3>
+            <p>Understand vitamins, minerals and nutritional properties.</p>
+        </div>
+
+        <div class="knowledge-box">
+            <h1>🌱</h1>
+            <h3>Growing Methods</h3>
+            <p>Explore soil, seasons and cultivation techniques.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>About Naturepedia 🌍</h2>
+
+    <p>
+        Naturepedia is an educational knowledge portal
+        dedicated to exploring the beautiful world of
+        fruits, vegetables, flowers, trees and plants.
+
+        Our mission is to make botanical knowledge
+        accessible to everyone.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>🌿 Naturepedia</h2>
+
+    <p>Discover Nature. Explore Knowledge. Protect Earth.</p>
+
+    <p>© 2026 Naturepedia. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
